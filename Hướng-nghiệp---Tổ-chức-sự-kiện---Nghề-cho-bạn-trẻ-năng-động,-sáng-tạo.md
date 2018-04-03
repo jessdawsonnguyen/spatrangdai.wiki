@@ -17,4 +17,5 @@ Những người làm marketing xem sự kiện như một cách để P
 
 Mong là những bạn nào đang ấp ủ ước mơ trở thành Event Specialist có thể tự rèn luyện bản thân từ khi còn ngồi trên ghế nhà trường, bản lĩnh bước vào nghề, bước vào đời. 
 > Đam mê nồng cháy, nhiệt huyết tuổi trẻ sẽ đưa bạn đến với nghề tổ chức sự kiện.
-                                                                                            [Đại Quang Minh Event](http://daiquangminhevent.com/vi/)
+                                                                                            
+[Đại Quang Minh Event](http://daiquangminhevent.com/vi/)
